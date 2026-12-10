@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T20:17:19.399428+00:00",
- "totalRaw": 3734,
- "totalJobs": 29,
+ "generatedAt": "2026-12-10T22:12:23.497525+00:00",
+ "totalRaw": 3751,
+ "totalJobs": 24,
  "sources": {
-  "Remotive": 104,
-  "Jobicy": 181,
+  "Remotive": 112,
+  "Jobicy": 179,
   "Arbeitnow": 900,
   "Himalayas": 100,
   "We Work Remotely": 100,
@@ -14,6 +14,48 @@
   "ATS failed": "choco"
  },
  "jobs": [
+  {
+   "company": "Intetics 2",
+   "title": "1251 Android Developer for Navigation App",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "Remote / Germany",
+   "eligCode": "m",
+   "eligLabel": "Remote / Germany",
+   "salary": "",
+   "date": "2026-12-10T15:20:07+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/intetics-2/remote-1251-android-developer-for-navigation-app-germany-157937",
+   "src": "Arbeitnow (DE/EU)",
+   "visa": false
+  },
+  {
+   "company": "Adyen",
+   "title": "Mobile Staff Engineer - (Payments & Terminal Experiences)",
+   "stack": "Mobile",
+   "level": "Lead",
+   "geo": "Chicago",
+   "eligCode": "m",
+   "eligLabel": "Chicago",
+   "salary": "",
+   "date": "2026-12-10T02:07:54+00:00",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8103468",
+   "src": "adyen (Greenhouse)",
+   "visa": false
+  },
+  {
+   "company": "Adyen",
+   "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
+   "stack": "Mobile",
+   "level": "Lead",
+   "geo": "Chicago",
+   "eligCode": "m",
+   "eligLabel": "Chicago",
+   "salary": "",
+   "date": "2026-12-10T02:07:18+00:00",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657",
+   "src": "adyen (Greenhouse)",
+   "visa": false
+  },
   {
    "company": "Adyen",
    "title": "Engineering Manager - Android",
@@ -26,20 +68,6 @@
    "date": "2026-12-09T14:02:07+00:00",
    "url": "https://job-boards.greenhouse.io/adyen/jobs/8167155",
    "src": "adyen (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "Street Group",
-   "title": "Mobile Developer - L5",
-   "stack": "Mobile",
-   "level": "Mid",
-   "geo": "Manchester",
-   "eligCode": "m",
-   "eligLabel": "Manchester",
-   "salary": "",
-   "date": "2026-12-09T12:40:13+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/mobile-developer-l5-manchester-406752",
-   "src": "Arbeitnow (DE/EU)",
    "visa": false
   },
   {
@@ -57,48 +85,6 @@
    "visa": false
   },
   {
-   "company": "Fundingcircle",
-   "title": "Mobile Engineering Manager",
-   "stack": "Mobile",
-   "level": "Lead",
-   "geo": "London",
-   "eligCode": "m",
-   "eligLabel": "London",
-   "salary": "",
-   "date": "2026-12-09T09:40:09+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/mobile-engineering-manager-london-448147",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "dkbcodefactory",
-   "title": "(Senior) Android Developer (x,f,m)",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "Berlin",
-   "eligCode": "m",
-   "eligLabel": "Berlin",
-   "salary": "",
-   "date": "2026-12-08T21:55:16+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-android-developer-xfm-berlin-208373",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "Wizz",
-   "title": "Android Software Engineer - Wizz",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "Paris",
-   "eligCode": "m",
-   "eligLabel": "Paris",
-   "salary": "",
-   "date": "2026-12-08T21:40:14+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/wizz/android-software-engineer-wizz-paris-64776",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
    "company": "Adyen",
    "title": "Software Engineer II (Kotlin) - Core Experience",
    "stack": "Android",
@@ -113,48 +99,6 @@
    "visa": false
   },
   {
-   "company": "Adyen",
-   "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
-   "stack": "Mobile",
-   "level": "Lead",
-   "geo": "Chicago",
-   "eligCode": "m",
-   "eligLabel": "Chicago",
-   "salary": "",
-   "date": "2026-12-08T12:04:12+00:00",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657",
-   "src": "adyen (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "Adyen",
-   "title": "Staff Engineer - Payments (Mobile & Terminal Experiences)",
-   "stack": "Mobile",
-   "level": "Lead",
-   "geo": "Chicago",
-   "eligCode": "m",
-   "eligLabel": "Chicago",
-   "salary": "",
-   "date": "2026-12-08T12:04:12+00:00",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8103468",
-   "src": "adyen (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "Wypoon",
-   "title": "Mobile Developer (Candidates Based in the Netherlands Only)",
-   "stack": "Mobile",
-   "level": "Mid",
-   "geo": "Amsterdam",
-   "eligCode": "m",
-   "eligLabel": "Amsterdam",
-   "salary": "",
-   "date": "2026-12-08T03:08:41+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": true
-  },
-  {
    "company": "Coinbase",
    "title": "Senior Software Engineer, Native Mobile - International",
    "stack": "Mobile",
@@ -166,20 +110,6 @@
    "date": "2026-12-08T02:37:24+00:00",
    "url": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028",
    "src": "coinbase (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "PROSTAFF Schweiz GmbH",
-   "title": "Senior Java/Kotlin Engineer – Zahlungsverkehr",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "Zürich",
-   "eligCode": "m",
-   "eligLabel": "Zürich",
-   "salary": "",
-   "date": "2026-12-07T09:31:28+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-java-kotlin-engineer-zahlungsverkehr-zurich-301096",
-   "src": "Arbeitnow (DE/EU)",
    "visa": false
   },
   {
