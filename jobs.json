@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12T21:50:05.436986+00:00",
- "totalRaw": 3730,
- "totalJobs": 27,
+ "generatedAt": "2026-12-13T21:07:11.393092+00:00",
+ "totalRaw": 3721,
+ "totalJobs": 23,
  "sources": {
   "Remotive": 96,
-  "Jobicy": 180,
+  "Jobicy": 170,
   "Arbeitnow": 900,
   "Himalayas": 100,
   "We Work Remotely": 100,
@@ -14,6 +14,20 @@
   "ATS failed": "choco"
  },
  "jobs": [
+  {
+   "company": "Talk360",
+   "title": "Senior Android Engineer",
+   "stack": "Android",
+   "level": "Senior",
+   "geo": "Amsterdam, Noord-Holland, Netherlands",
+   "eligCode": "m",
+   "eligLabel": "Amsterdam, Noord-Holland, Netherlands",
+   "salary": "",
+   "date": "2026-12-13T12:31:32+00:00",
+   "url": "https://www.arbeitnow.nl/jobs/companies/talk360/senior-android-engineer-amsterdam-158163",
+   "src": "Arbeitnow (DE/EU)",
+   "visa": false
+  },
   {
    "company": "dkbcodefactory",
    "title": "iOS Developer (x,f,m)",
@@ -54,20 +68,6 @@
    "date": "2026-12-12T03:45:07+00:00",
    "url": "https://jobicy.com/jobs/154994-senior-mobile-engineer",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "MotionMiners GmbH",
-   "title": "Software Developer: Android & IoT (m/w/d)",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "Dortmund",
-   "eligCode": "m",
-   "eligLabel": "Dortmund",
-   "salary": "",
-   "date": "2026-12-11T16:01:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/motionminers-gmbh/software-developer-android-iot-dortmund-115677",
-   "src": "Arbeitnow (DE/EU)",
    "visa": false
   },
   {
@@ -193,62 +193,6 @@
    "salary": "",
    "date": "2026-12-07T04:03:10+00:00",
    "url": "https://jobicy.com/jobs/159291-mobile-engineer-elevenmusic",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Cresta",
-   "title": "Senior Mobile Software Engineer - Android & iOS",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "Canada,  USA",
-   "eligCode": "n",
-   "eligLabel": "Canada,  USA",
-   "salary": "",
-   "date": "2026-12-06T08:41:37+00:00",
-   "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Beyond Sports",
-   "title": "Freelance Senior iOS Developer",
-   "stack": "iOS",
-   "level": "Senior",
-   "geo": "Hungary",
-   "eligCode": "m",
-   "eligLabel": "Hungary",
-   "salary": "120–160k HUF",
-   "date": "2026-12-06T04:20:12+00:00",
-   "url": "https://jobicy.com/jobs/167637-freelance-senior-ios-developer",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Housecall Pro",
-   "title": "Senior Android Software Engineer - Brazil",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "Brazil",
-   "eligCode": "n",
-   "eligLabel": "Brazil",
-   "salary": "6–7k USD",
-   "date": "2026-12-06T03:13:46+00:00",
-   "url": "https://jobicy.com/jobs/159204-senior-android-software-engineer-brazil",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Mozilla",
-   "title": "iOS Software Engineer",
-   "stack": "iOS",
-   "level": "Mid",
-   "geo": "Germany",
-   "eligCode": "m",
-   "eligLabel": "Germany",
-   "salary": "57–76k EUR",
-   "date": "2026-12-06T03:12:34+00:00",
-   "url": "https://jobicy.com/jobs/159096-ios-software-engineer",
    "src": "Jobicy",
    "visa": false
   },
