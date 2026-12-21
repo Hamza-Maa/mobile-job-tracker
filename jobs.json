@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T11:49:53.912480+00:00",
- "totalRaw": 3624,
- "totalJobs": 34,
+ "generatedAt": "2026-12-21T14:39:30.295665+00:00",
+ "totalRaw": 3582,
+ "totalJobs": 32,
  "sources": {
-  "Remotive": 112,
-  "Jobicy": 163,
+  "Remotive": 104,
+  "Jobicy": 169,
   "Arbeitnow": 900,
   "Himalayas": 100,
   "We Work Remotely": 100,
@@ -14,6 +14,104 @@
   "ATS failed": "choco"
  },
  "jobs": [
+  {
+   "company": "Binance",
+   "title": "Android Engineer (APAC Remote)",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "APAC",
+   "eligCode": "n",
+   "eligLabel": "APAC",
+   "salary": "",
+   "date": "2026-12-21T01:11:03+00:00",
+   "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
+   "src": "Jobicy",
+   "visa": false
+  },
+  {
+   "company": "Jobicy RSS",
+   "title": "Android Engineer (APAC Remote)",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "",
+   "eligCode": "m",
+   "eligLabel": "Unstated",
+   "salary": "",
+   "date": "2026-12-21T01:11:03+00:00",
+   "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
+   "src": "Jobicy RSS",
+   "visa": false
+  },
+  {
+   "company": "BJAK",
+   "title": "Android Software Engineer",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "Germany",
+   "eligCode": "m",
+   "eligLabel": "Germany",
+   "salary": "",
+   "date": "2026-12-21T01:09:26+00:00",
+   "url": "https://jobicy.com/jobs/163458-android-software-engineer",
+   "src": "Jobicy",
+   "visa": false
+  },
+  {
+   "company": "Jobicy RSS",
+   "title": "Android Software Engineer",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "",
+   "eligCode": "m",
+   "eligLabel": "Unstated",
+   "salary": "",
+   "date": "2026-12-21T01:09:26+00:00",
+   "url": "https://jobicy.com/jobs/163458-android-software-engineer",
+   "src": "Jobicy RSS",
+   "visa": false
+  },
+  {
+   "company": "BJAK",
+   "title": "iOS Developer",
+   "stack": "iOS",
+   "level": "Mid",
+   "geo": "Germany",
+   "eligCode": "m",
+   "eligLabel": "Germany",
+   "salary": "",
+   "date": "2026-12-21T01:09:22+00:00",
+   "url": "https://jobicy.com/jobs/163455-ios-developer",
+   "src": "Jobicy",
+   "visa": false
+  },
+  {
+   "company": "Jobicy RSS",
+   "title": "iOS Developer",
+   "stack": "iOS",
+   "level": "Mid",
+   "geo": "",
+   "eligCode": "m",
+   "eligLabel": "Unstated",
+   "salary": "",
+   "date": "2026-12-21T01:09:22+00:00",
+   "url": "https://jobicy.com/jobs/163455-ios-developer",
+   "src": "Jobicy RSS",
+   "visa": false
+  },
+  {
+   "company": "Branch",
+   "title": "Android Engineer",
+   "stack": "Android",
+   "level": "Mid",
+   "geo": "USA",
+   "eligCode": "n",
+   "eligLabel": "USA",
+   "salary": "145–155k USD",
+   "date": "2026-12-21T01:08:52+00:00",
+   "url": "https://jobicy.com/jobs/163435-android-engineer-2",
+   "src": "Jobicy",
+   "visa": false
+  },
   {
    "company": "BJAK",
    "title": "iOS Developer - AI Finance Agent",
@@ -26,20 +124,6 @@
    "date": "2026-12-20T02:48:34+00:00",
    "url": "https://jobicy.com/jobs/163264-ios-developer-ai-finance-agent",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "iOS Developer – AI Finance Agent",
-   "stack": "iOS",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-20T02:48:34+00:00",
-   "url": "https://jobicy.com/jobs/163264-ios-developer-ai-finance-agent",
-   "src": "Jobicy RSS",
    "visa": false
   },
   {
@@ -57,20 +141,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Android Software Engineer – AI Finance Agent",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-20T02:47:50+00:00",
-   "url": "https://jobicy.com/jobs/163234-android-software-engineer-ai-finance-agent",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "BJAK",
    "title": "Mobile Application Developer - AI Finance Agent",
    "stack": "Mobile",
@@ -82,20 +152,6 @@
    "date": "2026-12-20T02:47:35+00:00",
    "url": "https://jobicy.com/jobs/163239-mobile-application-developer-ai-finance-agent",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "Mobile Application Developer – AI Finance Agent",
-   "stack": "Mobile",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-20T02:47:35+00:00",
-   "url": "https://jobicy.com/jobs/163239-mobile-application-developer-ai-finance-agent",
-   "src": "Jobicy RSS",
    "visa": false
   },
   {
@@ -113,20 +169,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Android Developer – AI Finance Agent",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-20T02:47:34+00:00",
-   "url": "https://jobicy.com/jobs/163238-android-developer-ai-finance-agent",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "Fanatics",
    "title": "Staff Engineer - Mobile/Kotlin",
    "stack": "Android",
@@ -138,48 +180,6 @@
    "date": "2026-12-20T02:46:19+00:00",
    "url": "https://jobicy.com/jobs/155839-staff-engineer-mobile-kotlin",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "Staff Engineer – Mobile/Kotlin",
-   "stack": "Android",
-   "level": "Lead",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-20T02:46:19+00:00",
-   "url": "https://jobicy.com/jobs/155839-staff-engineer-mobile-kotlin",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
-   "company": "BeReal",
-   "title": "Senior Mobile Engineer (Monetization) - BeReal",
-   "stack": "Mobile",
-   "level": "Senior",
-   "geo": "Paris",
-   "eligCode": "m",
-   "eligLabel": "Paris",
-   "salary": "",
-   "date": "2026-12-19T21:40:26+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/bereal/senior-mobile-engineer-monetization-bereal-paris-178318",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "BeReal",
-   "title": "Freelance Senior Mobile Engineer (Monetization) - BeReal",
-   "stack": "Mobile",
-   "level": "Senior",
-   "geo": "Paris",
-   "eligCode": "m",
-   "eligLabel": "Paris",
-   "salary": "",
-   "date": "2026-12-19T21:40:26+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384",
-   "src": "Arbeitnow (DE/EU)",
    "visa": false
   },
   {
@@ -197,20 +197,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Senior Software Engineer (Mobile)",
-   "stack": "Mobile",
-   "level": "Senior",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-19T12:38:24+00:00",
-   "url": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "Housecall Pro",
    "title": "Senior iOS Software Engineer - Brazil",
    "stack": "iOS",
@@ -222,20 +208,6 @@
    "date": "2026-12-19T06:46:06+00:00",
    "url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "Senior iOS Software Engineer – Brazil",
-   "stack": "iOS",
-   "level": "Senior",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-19T06:46:06+00:00",
-   "url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
-   "src": "Jobicy RSS",
    "visa": false
   },
   {
