@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T14:39:30.295665+00:00",
- "totalRaw": 3582,
- "totalJobs": 32,
+ "generatedAt": "2026-12-22T13:43:19.007459+00:00",
+ "totalRaw": 3570,
+ "totalJobs": 29,
  "sources": {
   "Remotive": 104,
-  "Jobicy": 169,
+  "Jobicy": 162,
   "Arbeitnow": 900,
   "Himalayas": 100,
   "We Work Remotely": 100,
@@ -14,6 +14,20 @@
   "ATS failed": "choco"
  },
  "jobs": [
+  {
+   "company": "Good Hood GmbH / nebenan.de",
+   "title": "Senior Mobile Product Engineer: Kotlin, Swift and KMP (f/m/d)",
+   "stack": "Android",
+   "level": "Senior",
+   "geo": "Berlin",
+   "eligCode": "m",
+   "eligLabel": "Berlin",
+   "salary": "",
+   "date": "2026-12-21T14:02:23+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/good-hood-gmbh-nebenande/senior-mobile-product-engineer-kotlin-swift-and-kmp-berlin-91293",
+   "src": "Arbeitnow (DE/EU)",
+   "visa": false
+  },
   {
    "company": "Binance",
    "title": "Android Engineer (APAC Remote)",
@@ -29,20 +43,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Android Engineer (APAC Remote)",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-21T01:11:03+00:00",
-   "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "BJAK",
    "title": "Android Software Engineer",
    "stack": "Android",
@@ -57,20 +57,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Android Software Engineer",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-21T01:09:26+00:00",
-   "url": "https://jobicy.com/jobs/163458-android-software-engineer",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "BJAK",
    "title": "iOS Developer",
    "stack": "iOS",
@@ -82,20 +68,6 @@
    "date": "2026-12-21T01:09:22+00:00",
    "url": "https://jobicy.com/jobs/163455-ios-developer",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "iOS Developer",
-   "stack": "iOS",
-   "level": "Mid",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-21T01:09:22+00:00",
-   "url": "https://jobicy.com/jobs/163455-ios-developer",
-   "src": "Jobicy RSS",
    "visa": false
   },
   {
@@ -309,20 +281,6 @@
    "visa": false
   },
   {
-   "company": "Silver.dev",
-   "title": "The Mobile First Company - Senior/Staff Mobile Engineer",
-   "stack": "Mobile",
-   "level": "Lead",
-   "geo": "Argentina",
-   "eligCode": "m",
-   "eligLabel": "Argentina",
-   "salary": "",
-   "date": "2026-12-15T13:42:15+00:00",
-   "url": "https://jobicy.com/jobs/169213-the-mobile-first-company-senior-staff-mobile-engineer",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
    "company": "Coinbase",
    "title": "Senior Software Engineer, Native Mobile - International",
    "stack": "Mobile",
@@ -337,30 +295,16 @@
    "visa": false
   },
   {
-   "company": "Fanatics",
-   "title": "Senior Staff Engineer - Mobile/Kotlin",
-   "stack": "Android",
-   "level": "Lead",
-   "geo": "USA",
-   "eligCode": "n",
-   "eligLabel": "USA",
-   "salary": "163–265k USD",
-   "date": "2026-12-15T03:23:16+00:00",
-   "url": "https://jobicy.com/jobs/155305-senior-staff-engineer-mobile-kotlin",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
    "company": "Coinbase",
    "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
    "stack": "Mobile",
    "level": "Lead",
-   "geo": "Remote - Canada",
+   "geo": "Remote - USA",
    "eligCode": "n",
-   "eligLabel": "Remote - Canada",
+   "eligLabel": "Remote - USA",
    "salary": "",
    "date": "2026-12-14T17:25:18+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
+   "url": "https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850",
    "src": "coinbase (Greenhouse)",
    "visa": false
   },
@@ -446,6 +390,20 @@
    "date": "2026-12-01T09:49:07+00:00",
    "url": "https://careers.hellofresh.com/global/en/job/8366055?gh_jid=8366055",
    "src": "hellofresh (Greenhouse)",
+   "visa": false
+  },
+  {
+   "company": "Airbnb",
+   "title": "Senior Mobile Software Engineer, Quality Engineering",
+   "stack": "Mobile",
+   "level": "Senior",
+   "geo": "Anywhere in the World",
+   "eligCode": "y",
+   "eligLabel": "Worldwide",
+   "salary": "",
+   "date": "2026-11-24T06:02:03+00:00",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+   "src": "WWR Programming",
    "visa": false
   },
   {
