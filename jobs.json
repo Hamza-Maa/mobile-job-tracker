@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27T12:52:57.149519+00:00",
- "totalRaw": 3532,
- "totalJobs": 30,
+ "generatedAt": "2026-12-28T15:56:18.565305+00:00",
+ "totalRaw": 3521,
+ "totalJobs": 25,
  "sources": {
-  "Remotive": 88,
-  "Jobicy": 165,
+  "Remotive": 80,
+  "Jobicy": 160,
   "Arbeitnow": 900,
   "Himalayas": 100,
   "We Work Remotely": 100,
@@ -54,20 +54,6 @@
    "date": "2026-12-26T15:27:40+00:00",
    "url": "https://jobicy.com/jobs/171877-staff-software-engineer-ios",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "Staff Software Engineer, iOS",
-   "stack": "iOS",
-   "level": "Lead",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-26T15:27:40+00:00",
-   "url": "https://jobicy.com/jobs/171877-staff-software-engineer-ios",
-   "src": "Jobicy RSS",
    "visa": false
   },
   {
@@ -267,48 +253,6 @@
    "visa": false
   },
   {
-   "company": "BJAK",
-   "title": "Android Software Engineer",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "Germany",
-   "eligCode": "m",
-   "eligLabel": "Germany",
-   "salary": "",
-   "date": "2026-12-21T01:09:26+00:00",
-   "url": "https://jobicy.com/jobs/163458-android-software-engineer",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "BJAK",
-   "title": "iOS Developer",
-   "stack": "iOS",
-   "level": "Mid",
-   "geo": "Germany",
-   "eligCode": "m",
-   "eligLabel": "Germany",
-   "salary": "",
-   "date": "2026-12-21T01:09:22+00:00",
-   "url": "https://jobicy.com/jobs/163455-ios-developer",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Branch",
-   "title": "Android Engineer",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "USA",
-   "eligCode": "n",
-   "eligLabel": "USA",
-   "salary": "145–155k USD",
-   "date": "2026-12-21T01:08:52+00:00",
-   "url": "https://jobicy.com/jobs/163435-android-engineer-2",
-   "src": "Jobicy",
-   "visa": false
-  },
-  {
    "company": "Coinbase",
    "title": "Senior Mobile Engineer, (iOS/Android)",
    "stack": "Android",
@@ -404,20 +348,6 @@
    "date": "2026-12-14T17:24:21+00:00",
    "url": "https://www.coinbase.com/careers/positions/8241716?gh_jid=8241716",
    "src": "coinbase (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "Tilt",
-   "title": "Senior iOS Engineer",
-   "stack": "iOS",
-   "level": "Senior",
-   "geo": "USA Only",
-   "eligCode": "n",
-   "eligLabel": "USA Only",
-   "salary": "",
-   "date": "2026-11-27T14:20:38+00:00",
-   "url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-   "src": "WWR Programming",
    "visa": false
   },
   {
