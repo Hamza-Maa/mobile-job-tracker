@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-30T13:53:06.714689+00:00",
- "totalRaw": 3525,
- "totalJobs": 37,
+ "generatedAt": "2026-12-31T14:06:25.526538+00:00",
+ "totalRaw": 3497,
+ "totalJobs": 30,
  "sources": {
-  "Remotive": 80,
-  "Jobicy": 185,
-  "Arbeitnow": 900,
+  "Remotive": 72,
+  "Jobicy": 184,
+  "Arbeitnow": 889,
   "Himalayas": 100,
   "We Work Remotely": 100,
   "WWR Programming": 25,
@@ -14,6 +14,20 @@
   "ATS failed": "choco"
  },
  "jobs": [
+  {
+   "company": "Jobgether",
+   "title": "(Senior) Android Developer (m/f/d)",
+   "stack": "Android",
+   "level": "Senior",
+   "geo": "Germany",
+   "eligCode": "m",
+   "eligLabel": "Germany",
+   "salary": "",
+   "date": "2026-12-31T09:27:11+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-android-developer-germany-232179",
+   "src": "Arbeitnow (DE/EU)",
+   "visa": false
+  },
   {
    "company": "Bjak",
    "title": "Mobile Engineer",
@@ -127,20 +141,6 @@
    "visa": false
   },
   {
-   "company": "Jobicy RSS",
-   "title": "Senior Android Software Engineer, Consumer Engineering",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-29T23:06:41+00:00",
-   "url": "https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
    "company": "Reddit",
    "title": "Senior Android Engineer, Android Platform",
    "stack": "Android",
@@ -152,90 +152,6 @@
    "date": "2026-12-29T23:06:40+00:00",
    "url": "https://jobicy.com/jobs/173283-senior-android-engineer-android-platform",
    "src": "Jobicy",
-   "visa": false
-  },
-  {
-   "company": "Jobicy RSS",
-   "title": "Senior Android Engineer, Android Platform",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "",
-   "eligCode": "m",
-   "eligLabel": "Unstated",
-   "salary": "",
-   "date": "2026-12-29T23:06:40+00:00",
-   "url": "https://jobicy.com/jobs/173283-senior-android-engineer-android-platform",
-   "src": "Jobicy RSS",
-   "visa": false
-  },
-  {
-   "company": "Forteil GmbH - bonify",
-   "title": "(Senior) Software Engineer — Frontend (Mobile)",
-   "stack": "Mobile",
-   "level": "Senior",
-   "geo": "Berlin",
-   "eligCode": "m",
-   "eligLabel": "Berlin",
-   "salary": "",
-   "date": "2026-12-29T10:30:38+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-frontend-mobile-berlin-148171",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "Deliveroo",
-   "title": "Senior Software Engineer - iOS",
-   "stack": "iOS",
-   "level": "Senior",
-   "geo": "London",
-   "eligCode": "m",
-   "eligLabel": "London",
-   "salary": "",
-   "date": "2026-12-29T09:55:22+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-software-engineer-ios-london-222793",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "Deliveroo",
-   "title": "Senior Software Engineer - Android",
-   "stack": "Android",
-   "level": "Senior",
-   "geo": "London",
-   "eligCode": "m",
-   "eligLabel": "London",
-   "salary": "",
-   "date": "2026-12-29T09:55:22+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-software-engineer-android-london-340791",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "ElevenLabs",
-   "title": "Android Engineer - Creative App",
-   "stack": "Android",
-   "level": "Mid",
-   "geo": "Remote / Remote",
-   "eligCode": "m",
-   "eligLabel": "Remote / Remote",
-   "salary": "",
-   "date": "2026-12-28T18:40:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-android-engineer-creative-app-146110",
-   "src": "Arbeitnow (DE/EU)",
-   "visa": false
-  },
-  {
-   "company": "ElevenLabs",
-   "title": "Mobile Engineer - ElevenMusic",
-   "stack": "Mobile",
-   "level": "Mid",
-   "geo": "Remote / Remote",
-   "eligCode": "m",
-   "eligLabel": "Remote / Remote",
-   "salary": "",
-   "date": "2026-12-28T18:40:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275",
-   "src": "Arbeitnow (DE/EU)",
    "visa": false
   },
   {
@@ -516,20 +432,6 @@
    "date": "2026-12-14T17:24:21+00:00",
    "url": "https://www.coinbase.com/careers/positions/8241716?gh_jid=8241716",
    "src": "coinbase (Greenhouse)",
-   "visa": false
-  },
-  {
-   "company": "Canonical",
-   "title": "Web Engineer - JS, TS, Flutter",
-   "stack": "Flutter",
-   "level": "Mid",
-   "geo": "Home based - Worldwide",
-   "eligCode": "y",
-   "eligLabel": "Worldwide",
-   "salary": "",
-   "date": "2026-11-16T12:02:49+00:00",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/5150422",
-   "src": "canonical (Greenhouse)",
    "visa": false
   }
  ]
